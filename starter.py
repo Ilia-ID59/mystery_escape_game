@@ -27,7 +27,8 @@ def play_room():
             if has_key:
                 print("You use the key.")
                 print("The door opens!")
-                print("Congratulations! You escaped!")
+                print("Congratulations for Your good escaped!")
+
                 return True
             print("The door is locked.")
 
