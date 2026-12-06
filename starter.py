@@ -56,7 +56,7 @@ def main():
         while True:
             play_room()
             if not ask_play_again():
-                print("Thanks for playing!")
+                print("Thanks you for playing!")
                 break
     except (KeyboardInterrupt, EOFError):
         print("\n\nGame exited. Goodbye!")
