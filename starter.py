@@ -28,6 +28,7 @@ def play_room():
                 print("You use the key.")
                 print("The door opens!")
                 print("Congratulations for Your good escaped!")
+
                 return True
             print("The door is locked.")
 
