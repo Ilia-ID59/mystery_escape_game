@@ -16,6 +16,7 @@ In this terminal-based escape room, you are trapped in a locked room. By explori
 - **Graceful Exit:** Pressing `Ctrl+C` exits the game with a friendly message instead of showing an error.
 - **Clean Code Structure:** Game logic is split into separate functions (`show_intro`, `show_menu`, `play_room`, `ask_play_again`, `main`).
 - **No External Dependencies:** Uses only the Python standard library.
+- **Score System (v1.1):** You start with 100 points. Each valid move costs 5 points, and finding the key gives a 20-point bonus. A final score and rank are shown after you escape.
 
 ## 🚀 How to Run
 
@@ -88,7 +89,7 @@ If you see a version number like `Python 3.10.4`, you are good to go. If you get
 
 > Replace the image path below with your own screenshot of the game running in the terminal.
 
-![Game Screenshot](image_and_video/screenshots_1.jpg)
+![Game Screenshot](image_and_video/screenshots_2.jpg)
 
 Example of the game output:
 
@@ -99,6 +100,7 @@ Example of the game output:
 
 You wake up in a locked room.
 You need to find a way to escape.
+You start with 100 points. Every move costs 5 points.
 
 What do you want to do?
 1. Check the door
@@ -106,7 +108,8 @@ What do you want to do?
 3. Look at the window
 Choose 1, 2, or 3: 2
 
-You found a small key!
+You found a small key! (+20 points)
+Score: 115
 
 What do you want to do?
 1. Check the door
@@ -116,10 +119,16 @@ Choose 1, 2, or 3: 1
 
 You use the key.
 The door opens!
-Congratulations! You escaped!
+ Congratulations for Your good escaped!
+
+--------- RESULT ---------
+Moves used : 2
+Final score: 110
+Rank       : Master Escaper
+--------------------------
 
 Play again? (y/n): n
-Thanks you for playing!
+Thank you for playing!
 ```
 
 ## 🛠️ Technologies Used
